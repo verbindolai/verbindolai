@@ -1,6 +1,6 @@
 ### Nikolai Wieczorek
 
-Software Engineer at [Scalable Capital](https://scalable.capital/) in Munich. I write back-end Kotlin and Spring most days, with detours into Angular and the occasional embedded side project. Based in Germany. CS B.Sc. from Ostfalia.
+Software Engineer working in FinTech. I write back-end Kotlin and Spring most days, with detours into Angular and the occasional embedded side project. Based in Germany. CS B.Sc. from Ostfalia.
 
 ---
 
